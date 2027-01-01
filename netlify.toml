@@ -11,17 +11,11 @@
   to = "/tracker.html"
   status = 200
 
-# Friendly path: /emom -> the relocated EMOM Fitness timer app
+# Old timer address: /emom -> app root
 [[redirects]]
   from = "/emom"
-  to = "/emom.html"
-  status = 200
-
-# Friendly path: /thanks -> enquiry form success page
-[[redirects]]
-  from = "/thanks"
-  to = "/thanks.html"
-  status = 200
+  to = "/"
+  status = 301
 
 # Long-cache the icons, never cache the HTML (so updates ship instantly).
 [[headers]]
@@ -31,16 +25,5 @@
 
 [[headers]]
   for = "/*.png"
-  [headers.values]
-    Cache-Control = "public, max-age=604800"
-
-# Photos (football site) — cache for 7 days.
-[[headers]]
-  for = "/img/*"
-  [headers.values]
-    Cache-Control = "public, max-age=604800"
-
-[[headers]]
-  for = "/*.jpg"
   [headers.values]
     Cache-Control = "public, max-age=604800"
