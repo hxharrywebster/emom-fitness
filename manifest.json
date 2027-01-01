@@ -1,13 +1,11 @@
 {
-  "name": "Buscho's Football Clinic",
-  "short_name": "Buscho's",
-  "description": "Junior football (soccer) coaching for ages 4-12 across Sydney and regional NSW.",
-  "id": "/",
+  "name": "EMOM Fitness",
+  "short_name": "EMOM",
+  "description": "Apple Fitness-style EMOM workout timer with 10 programs",
   "start_url": "/",
-  "scope": "/",
   "display": "standalone",
-  "background_color": "#0a0e0c",
-  "theme_color": "#0a0e0c",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "orientation": "portrait",
   "icons": [
     {
